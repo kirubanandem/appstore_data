@@ -37,7 +37,7 @@
   },
    {
     "title": "cPanel Hosting Client",
-    "iconUrl": "https://github.com/kirubanandem/cpanel_android_client/blob/main/play-store-icon-512.png",
+    "iconUrl": "https://raw.githubusercontent.com/kirubanandem/cpanel_android_client/main/play-store-icon-512.png",
     "downloadUrl": "https://raw.githubusercontent.com/kirubanandem/cpanel_android_client/main/cPanel-HostingClient.apk",
     "description": "https://raw.githubusercontent.com/kirubanandem/cpanel_android_client/main/README.md",
     "packageName": "com.kirubanandem.cpanelclient",
